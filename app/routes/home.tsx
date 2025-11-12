@@ -1,13 +1,13 @@
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import { VoiceAnalyzer } from "../components/VoiceAnalyzer";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "🎙️ AI Voice Analyzer" },
+    { name: "description", content: "Understand the Emotions Behind Every Call" },
   ];
 }
 
 export default function Home() {
-  return <Welcome />;
+  return <VoiceAnalyzer />;
 }
